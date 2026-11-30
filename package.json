@@ -1,0 +1,1 @@
+{"name":"vinyl-store","version":"3.0.0","type":"commonjs","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2","mongoose":"^8.9.0","dotenv":"^16.4.7","bcryptjs":"^2.4.3","express-session":"^1.18.1"}}

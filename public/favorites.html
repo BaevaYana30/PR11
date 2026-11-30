@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VINYL STORE — Избранное</title>
+    <link rel="stylesheet" href="/style.css">
+    <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+</head>
+<body data-page="favorites">
+    <header class="topbar">
+        <a class="logo" href="/index.html">VINYL<span> STORE.</span></a>
+        <nav aria-label="Основное меню"><a data-page="home" href="/index.html">Главная</a>
+<a data-page="catalog" href="/catalog.html">Каталог</a>
+<a data-page="new" href="/new.html">Новинки</a>
+<a data-page="favorites" href="/favorites.html">Избранное</a>
+<a data-page="cart" href="/cart.html">Корзина <b id="count">0</b></a>
+<a data-page="journal" href="/journal.html">Журнал</a>
+<a data-page="about" href="/about.html">О магазине</a>
+<a data-page="admin" href="/admin.html">Администратор</a></nav>
+        <button id="theme" class="outline">◐ Тема</button>
+    </header>
+    <main>
+        <div id="app"><p>Загрузка каталога…</p></div>
+        <footer>VINYL STORE © 2026 · Астана · Музыка, которую можно почувствовать.</footer>
+    </main>
+    <div id="toast" role="status"></div>
+    <audio id="audio" preload="none"></audio>
+    <script type="module" src="/app.js"></script>
+</body>
+</html>
